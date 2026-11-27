@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Balkan Imovina">
+  <rect width="64" height="64" rx="15" fill="#173F4A"/>
+  <path d="M37 11.5 L52.5 27 L46 51.5 L30.5 50.23 Z" fill="#E0A73C"/>
+  <path d="M12.5 21 L37 11.5 L52.5 27 L46 51.5 L15.5 49 Z" fill="none" stroke="#F4F7F6" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M37 11.5 L30.5 50.23" fill="none" stroke="#F4F7F6" stroke-width="3.4" stroke-linecap="butt"/>
+</svg>
